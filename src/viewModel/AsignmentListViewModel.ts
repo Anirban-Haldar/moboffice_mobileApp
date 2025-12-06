@@ -138,7 +138,8 @@ console.log("API response for tasks:", response);
         dttm: timestamp,
       };
 
-      await ApiService.post("location/update", body);
+      // await ApiService.post("location/update", body);
+       await ApiService.post("location/insert", body);
     } catch (err) {
       console.log("Location error:", err);
     }
